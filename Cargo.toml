@@ -1,0 +1,27 @@
+[package]
+name = "jeffersongoncalves-laravel-rust-settings-discord-logger"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Manage laravel-rust-discord-logger from the database (shared with the PHP package's settings)"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-settings-discord-logger"
+keywords = ["laravel", "discord", "logging", "settings"]
+
+[lib]
+name = "laravel_rust_settings_discord_logger"
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+jeffersongoncalves-laravel-rust-discord-logger = { version = "0.2", git = "https://github.com/jeffersongoncalves/laravel-rust-discord-logger" }
+jeffersongoncalves-laravel-rust-settings = { version = "0.1.1", git = "https://github.com/jeffersongoncalves/laravel-rust-settings" }
+reqwest = { version = "0.13", default-features = false, features = ["rustls-no-provider"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt", "sync", "time", "macros"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", default-features = false, features = ["registry"] }
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
