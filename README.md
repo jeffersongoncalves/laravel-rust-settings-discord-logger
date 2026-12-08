@@ -2,6 +2,10 @@
 
 # Laravel Rust Settings Discord Logger
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-settings-discord-logger?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-settings-discord-logger/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-settings-discord-logger/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-settings-discord-logger/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-settings-discord-logger?style=flat-square)](LICENSE.md)
+
 Manage [laravel-rust-discord-logger](https://github.com/jeffersongoncalves/laravel-rust-discord-logger) from the database instead of the environment, for [Laravel for Rust](https://laravel.com/rust). The webhook URL, minimum level, mentions, per-level webhooks, deduplication and rate limits are stored with [laravel-rust-settings](https://github.com/jeffersongoncalves/laravel-rust-settings) and applied at runtime: change them without a deploy.
 
 Rust port of [jeffersongoncalves/laravel-settings-discord-logger](https://github.com/jeffersongoncalves/laravel-settings-discord-logger). It uses the same `settings` rows (group `discord-logger`, encrypted `webhook_url` and `level_webhooks`), so a PHP app and a Rust app with the same `APP_KEY` share them.
