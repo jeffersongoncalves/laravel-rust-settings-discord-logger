@@ -1436,7 +1436,7 @@ checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
 [[package]]
 name = "jeffersongoncalves-laravel-rust-discord-logger"
 version = "0.2.0"
-source = "git+https://github.com/jeffersongoncalves/laravel-rust-discord-logger#cc71816ccc1de8286f0462b3b0f1a5d95a0a7ccd"
+source = "git+https://github.com/jeffersongoncalves/laravel-rust-discord-logger#5e7af542b5551803aaf91c112cdbd7f1ac546e33"
 dependencies = [
  "laravel-rust",
  "regex",
